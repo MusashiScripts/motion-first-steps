@@ -1,0 +1,31 @@
+@import "tailwindcss";
+
+:root {
+  scroll-behavior: smooth;
+}
+
+.bounce-right {
+  animation: bounce-right 1s ease-out infinite both;
+}
+
+@keyframes bounce-right {
+  from {
+    transform: translateX(5px);
+  }
+
+  25% {
+    transform: translateX(-5px);
+  }
+
+  50% {
+    transform: translateX(-5px);
+  }
+
+  75% {
+    transform: translateX(-5px);
+  }
+
+  to {
+    transform: translateX(-5px);
+  }
+}
