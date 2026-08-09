@@ -40,7 +40,7 @@ function App() {
 
         <CursorNavbar />
 
-        <SvgFeatures />
+        {/* <SvgFeatures /> */}
 
         <ParallaxFeatures />
 
